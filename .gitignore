@@ -1,0 +1,103 @@
+
+# =========================
+# PYTHON CACHE
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# VIRTUAL ENVIRONMENT
+# =========================
+venv/
+.venv/
+env/
+ENV/
+
+# =========================
+# ENVIRONMENT VARIABLES
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# JUPYTER NOTEBOOK
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS CODE
+# =========================
+.vscode/
+
+# =========================
+# PYCHARM
+# =========================
+.idea/
+
+# =========================
+# BUILD & DISTRIBUTION
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# LOG FILES
+# =========================
+*.log
+
+# =========================
+# TESTING & COVERAGE
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# =========================
+# TEMPORARY FILES
+# =========================
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# =========================
+# DATABASE FILES
+# =========================
+*.sqlite3
+*.db
+
+# =========================
+# MACHINE LEARNING
+# =========================
+*.pkl
+*.pickle
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# =========================
+# OPERATING SYSTEM
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# PYTHON PACKAGE MANAGERS
+# =========================
+Pipfile.lock
+poetry.lock
+
+# =========================
+# DOCUMENTATION BUILDS
+# =========================
+docs/_build/
+site/
