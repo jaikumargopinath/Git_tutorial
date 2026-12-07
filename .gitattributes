@@ -1,0 +1,28 @@
+# Automatically detect text files
+* text=auto
+
+# Python files
+*.py text eol=lf
+
+# Jupyter Notebook files
+*.ipynb text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# Configuration files
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
+
+# Windows batch files
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.exe binary
